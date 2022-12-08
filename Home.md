@@ -1,1 +1,1 @@
-![](studyplusthumbnail.jpg)
+https://mmsstudy.repl.co/calendar.jpg
