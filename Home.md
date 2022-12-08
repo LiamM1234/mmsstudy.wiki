@@ -1,1 +1,1 @@
-![](https://mmsstudy.repl.co/calendar.jpg)
+Study+ Official Drops 12/9
